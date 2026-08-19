@@ -1,0 +1,6 @@
+Sorteador de Grupos e
+Ordem de Apresentação
+
+O usuário digita os nomes em campos separados (quantidade fixa definida
+por vocês); ao clicar em sortear, o app define a ordem de apresentação ou
+divide a turma em times. Inclua um botão para sortear novamente.
